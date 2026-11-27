@@ -1,4 +1,4 @@
-# SAGA
+# Workflow Associates LLC
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,17 +64,17 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-SAGA is a network‑marketing CRM that helps marketers manage contacts, leads and daily follow‑up. It provides a pipeline view from first contact to closed, email broadcasts, shareable prospect pages and forms, and team‑wide daily action plans. Built by Workflow Associates LLC, SAGA aims to enable sustainable businesses through guided follow‑up and automated outreach.
+Workflow Associates LLC provides SAGA, a network‑marketing CRM designed to turn daily follow‑up into a structured plan. The platform offers pipeline management, guided actions, email broadcasts, shareable prospect pages, and team‑wide coordination tools. It aims to help network marketers maintain consistent engagement, automate lead nurturing, and scale their businesses through integrated CRM and marketing features.
 
-**Areas:** CRM · Network Marketing · Email Broadcasts · Prospecting Tools
+**Areas:** Network Marketing · CRM · Email Broadcast
 
-## SAGA on APIs.io
+## Workflow Associates LLC on APIs.io
 
-Everything profiled for SAGA is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/thesaga-app/](https://apis.io/providers/thesaga-app/)** — or go straight to one of the APIs or properties below.
+Everything profiled for Workflow Associates LLC is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/thesaga-app/](https://apis.io/providers/thesaga-app/)** — or go straight to one of the APIs or properties below.
 
 ### APIs (1)
 
-- [SAGA API](https://apis.io/apis/thesaga-app/saga-api/) — SAGA provides a network‑marketing CRM API documented in the help center. No machine‑readable contract was found.
+- [SAGA Help Center](https://apis.io/apis/thesaga-app/saga-help-center/) — Help documentation for the SAGA CRM platform.
 
 ### Published properties
 
@@ -84,21 +84,21 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [SAGA Domain Security](https://apis.io/security/thesaga-app/thesaga-app-domain-security/)
+- [Workflow Associates LLC Domain Security](https://apis.io/security/thesaga-app/thesaga-app-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [SAGA Plans Pricing](https://apis.io/plans/thesaga-app/thesaga-app-plans-pricing/)
+- [Workflow Associates LLC Plans Pricing](https://apis.io/plans/thesaga-app/thesaga-app-plans-pricing/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://thesaga.app/)
-- [Getting started](https://thesaga.app/features)
-- [API reference](https://thesaga.app/.well-known/mcp/server-card.json)
+- [Documentation](https://thesaga.app/features)
+- [Getting started](https://help.thesaga.app/articles/5358325-onboarding-your-fast-track-to-network-marketing)
 - [Support](https://help.thesaga.app/)
 - [Changelog](https://feedback.thesaga.app/changelog)
 - [Terms of service](https://thesaga.app/terms)
@@ -106,18 +106,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 21.1** — emerging · rubric 0.29.0 · scored 2026-11-26
+**Kin Score 23.5** — emerging · rubric 0.27.0 · scored 2026-11-27
 
 | Facet | Score |
 |---|---|
-| Discoverability | 55.4 |
+| Discoverability | 48.2 |
 | Contract quality | 0.0 |
 | Contract governance | 16.4 |
-| Operational transparency | 14.3 |
-| Developer ergonomics | 23.8 |
-| Access clarity | 32.3 |
+| Operational transparency | 15.8 |
+| Developer ergonomics | 26.2 |
+| Access clarity | 40.0 |
 
-**Agent readiness 24.7** — agent-aware
+**Agent readiness 21.8** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -132,7 +132,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Rate Limit Signal | — |
 | Event Surface Described | — |
 | Agent Skills | — |
-| Well Known Catalog | yes |
+| Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
@@ -143,11 +143,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
 | MCP Tool Quality | na |
-| Onboarding Descriptor | — |
-| Dns Aid Index | na |
-| Markdown Negotiation | yes |
 
-**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/thesaga-app/](https://apis.io/providers/thesaga-app/).
 
@@ -155,7 +152,7 @@ The rubric is published at [github.com/api-evangelist/kin-score](https://github.
 
 API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
 
-The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for SAGA: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Workflow Associates LLC: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
 
 ## Open an issue
 
